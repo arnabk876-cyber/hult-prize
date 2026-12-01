@@ -1,4 +1,6 @@
+{% extends 'base.html' %}
 {% load static %}
+{% block title %}Hult Spark - Question{% endblock title %}
 
 {% block css %}
 <style>
@@ -205,7 +207,7 @@
                 {% endfor %}
             </div>
             <div class="button-leaderboard-container">
-                <a href="{% url 'leaderboard' %}" class="leaderboard-link">leaderboard <span class="arrow">→</span></a>
+                <a href="{% url 'quiz:leaderboard' %}" class="leaderboard-link">leaderboard <span class="arrow">→</span></a>
                 <button type="submit" id="submit-button" class="submit-answer" disabled>Submit Answer</button>
             </div>
         </form>
@@ -216,7 +218,7 @@
             <input type="hidden" name="time_remaining" id="time_remaining" value="{{ time_remaining }}">
             <textarea name="answer" style="width: 100%; padding: 10px; border-radius: 10px; font-size: 1.1rem;"
                 oninput="enableSubmitButton()" required></textarea><br>
-            <button class="submit-answer" id="submit-button" type="submit" enabled>Submit Answer</button>
+            <button class="submit-answer" id="submit-button" type="submit" disabled>Submit Answer</button>
         </form>
         {% endif %}
 

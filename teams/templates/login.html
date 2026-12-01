@@ -1,4 +1,4 @@
-{% extends 'base.html' %} {% load static %} {% block title %}Hult Prize -
+{% extends 'base.html' %} {% load static %} {% block title %}EF Hult Prize 2027 -
 Login{% endblock title %} {% block css %}
 <style>
   #preloader {
@@ -10,10 +10,12 @@ Login{% endblock title %} {% block css %}
     height: 100vh;
     width: 100vw;
     position: fixed;
+    top: 0;
+    left: 0;
   }
 
   body {
-    background: var(--pink);
+    background: linear-gradient(135deg, #150007 0%, #3c266c 45%, #902991 80%, #e93099 100%);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -42,15 +44,16 @@ Login{% endblock title %} {% block css %}
   }
 
   .login-logo img {
-    width: 150px;
+    width: 240px;
+    max-width: 100%;
     height: auto;
   }
 
   .login-title {
     text-align: center;
     font-size: 32px;
-    font-weight: 700;
-    color: var(--purple);
+    font-weight: 800;
+    color: var(--ink);
     margin-bottom: 32px;
   }
 
@@ -112,12 +115,12 @@ Login{% endblock title %} {% block css %}
   .submit-btn {
     width: 100%;
     padding: 16px;
-    background: linear-gradient(135deg, var(--pink) 0%, var(--purple) 100%);
+    background: var(--grad-purple);
     color: var(--white);
     border: none;
     border-radius: 12px;
     font-size: 16px;
-    font-weight: 600;
+    font-weight: 700;
     cursor: pointer;
     transition: all 0.3s ease;
     margin-top: 8px;
@@ -125,7 +128,7 @@ Login{% endblock title %} {% block css %}
 
   .submit-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(236, 0, 140, 0.4);
+    box-shadow: 0 8px 20px rgba(233, 48, 153, 0.4);
   }
 
   .signup-link {
@@ -257,7 +260,7 @@ Login{% endblock title %} {% block css %}
 <div class="login-container">
   <div class="login-card">
     <div class="login-logo">
-      <img src="{% static 'assets/edcnewlogo.png' %}" alt="Hult Prize Logo" />
+      <img src="{% static 'assets/brand27/hp-atomized-light-purple.png' %}" alt="EF Hult Prize 2027 Logo" />
     </div>
     <h1 class="login-title">Welcome Back</h1>
 
@@ -318,12 +321,12 @@ Login{% endblock title %} {% block css %}
   });
 
   // Close alert
-  const closeBtn = document.querySelector(".btn-close");
-  if (closeBtn) {
+  document.querySelectorAll(".btn-close").forEach((closeBtn) => {
     closeBtn.addEventListener("click", () => {
-      document.querySelector(".alert").style.display = "none";
+      const alertEl = closeBtn.closest(".alert");
+      if (alertEl) alertEl.style.display = "none";
     });
-  }
+  });
 
   // Password visibility toggle
   const off = document.getElementById("off");

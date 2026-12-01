@@ -2,6 +2,8 @@
 from django.urls import path, re_path
 from .views import *
 
+app_name = 'quiz'
+
 urlpatterns = [
     path('', quiz_home, name='quiz_home'),
     path('start/', start_quiz, name='start_quiz'),

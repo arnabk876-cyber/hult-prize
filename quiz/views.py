@@ -39,7 +39,7 @@ def start_quiz(request):
     
     first_question = get_next_question(request.user)
     if not first_question or current_time > QUIZ_END_TIME:
-        return redirect('quiz_finished')
+        return redirect('quiz:quiz_finished')
     return redirect('quiz:display_question', question_id=first_question.id)
 
 @login_required
@@ -58,20 +58,23 @@ def display_question(request, question_id):
         if next_question:
             return redirect('quiz:display_question', question_id=next_question.id)
         else:
-            return redirect('quiz_finished')
+            return redirect('quiz:quiz_finished')
     
     if request.method == 'POST' and not UserResponse.objects.filter(user=request.user, question=question).exists():
         points = min(100,max(0, int((time_remaining / question_duration) * MAX_POINTS)))
         
         if question.question_type == 'mcq':
-            selected_choice = get_object_or_404(Choice, id=request.POST.get('choice'))
-            UserResponse.objects.create(user=request.user, question=question, selected_choice=selected_choice)
-            if selected_choice.is_correct:
-                update_leaderboard_points(request.user, points)
+            choice_id = request.POST.get('choice')
+            if choice_id:
+                selected_choice = get_object_or_404(Choice, id=choice_id, question=question)
+                UserResponse.objects.create(user=request.user, question=question, selected_choice=selected_choice)
+                if selected_choice.is_correct:
+                    update_leaderboard_points(request.user, points)
         else:
-            user_answer = request.POST.get('answer')
+            user_answer = request.POST.get('answer') or ''
             UserResponse.objects.create(user=request.user, question=question, answer_text=user_answer)
-            if user_answer.lower().strip() == question.correct_answer.lower().strip():
+            correct_answer = question.correct_answer or ''
+            if user_answer.lower().strip() == correct_answer.lower().strip():
                 update_leaderboard_points(request.user, points)
 
         return HttpResponseRedirect(reverse('quiz:display_question', args=[question_id]))

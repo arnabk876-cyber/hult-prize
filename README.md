@@ -1,7 +1,7 @@
 # Hult Prize NIT Durgapur
 
 <p align="center">
-  <img src="teams/static/assets/hultprizelogonewcropped.png" alt="Hult Prize Logo" width="400"/>
+  <img src="teams/static/assets/brand27/hp-atomized-light-purple.png" alt="EF Hult Prize 2027 Logo" width="420"/>
 </p>
 
 <p align="center">

@@ -1,5 +1,5 @@
 {% extends 'base.html' %} {% load static %} {% block title %}Winners & Speakers
-- Hult Prize NITD{% endblock title %} {% block css %}
+- EF Hult Prize 2027 NITD{% endblock title %} {% block css %}
 <style>
   * {
     margin: 0;
@@ -12,8 +12,8 @@
   }
 
   .gradient-banner {
-    background: linear-gradient(90deg, #2a1dd8 0%, #ce038c 100%);
-    padding: 14px 0;
+    background: var(--grad-banner);
+    padding: 14px 16px;
     text-align: center;
     position: relative;
     width: 100%;
@@ -63,7 +63,7 @@
 
   /* Hero Section */
   .speakers-hero {
-    background: linear-gradient(135deg, #1d1563 0%, #0d0b3d 100%);
+    background: linear-gradient(135deg, #150007 0%, #3c266c 55%, #902991 100%);
     padding: 100px 2rem 80px;
     text-align: center;
     color: var(--white);
@@ -80,12 +80,12 @@
     height: 100%;
     background-image: radial-gradient(
         circle at 20% 30%,
-        rgba(236, 0, 140, 0.1) 0%,
+        rgba(254, 126, 27, 0.18) 0%,
         transparent 50%
       ),
       radial-gradient(
         circle at 80% 70%,
-        rgba(42, 29, 216, 0.1) 0%,
+        rgba(233, 48, 153, 0.2) 0%,
         transparent 50%
       );
     pointer-events: none;
@@ -215,25 +215,26 @@
     top: 20px;
     left: 20px;
     padding: 10px 24px;
-    background: linear-gradient(135deg, var(--pink) 0%, var(--purple) 100%);
+    background: var(--grad-purple);
     color: var(--white);
     border-radius: 9999px;
     font-size: 13px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
-    box-shadow: 0 4px 16px rgba(236, 0, 140, 0.3);
+    box-shadow: 0 4px 16px rgba(144, 41, 145, 0.35);
     z-index: 10;
   }
 
   .winner-badge.runner-up {
-    background: linear-gradient(135deg, #64748b 0%, #475569 100%);
-    box-shadow: 0 4px 16px rgba(100, 116, 139, 0.3);
+    background: linear-gradient(135deg, #3c266c 0%, #292563 100%);
+    box-shadow: 0 4px 16px rgba(60, 38, 108, 0.3);
   }
 
   .winner-badge.special {
-    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-    box-shadow: 0 4px 16px rgba(245, 158, 11, 0.3);
+    background: var(--grad-solar);
+    color: #150007;
+    box-shadow: 0 4px 16px rgba(254, 126, 27, 0.35);
   }
 
   .winner-card-content {
@@ -323,21 +324,21 @@
   }
 
   .speaker-badge.judge {
-    background: linear-gradient(135deg, var(--pink) 0%, var(--purple) 100%);
+    background: var(--grad-purple);
     color: var(--white);
-    box-shadow: 0 4px 16px rgba(236, 0, 140, 0.25);
+    box-shadow: 0 4px 16px rgba(144, 41, 145, 0.25);
   }
 
   .speaker-badge.mentor {
-    background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
-    color: var(--white);
-    box-shadow: 0 4px 16px rgba(139, 92, 246, 0.25);
+    background: var(--grad-solar);
+    color: #150007;
+    box-shadow: 0 4px 16px rgba(254, 126, 27, 0.25);
   }
 
   .speaker-badge.speaker {
-    background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+    background: linear-gradient(135deg, #3c266c 0%, #902991 100%);
     color: var(--white);
-    box-shadow: 0 4px 16px rgba(6, 182, 212, 0.25);
+    box-shadow: 0 4px 16px rgba(60, 38, 108, 0.25);
   }
 
   .speaker-content h3 {
@@ -431,13 +432,13 @@
 {% endblock css %} {% block body %}
 <!-- Gradient Banner -->
 <div class="gradient-banner">
-  <a href="/faqs">Meet Stick 'Em, our 2025 Hult Prize winners</a>
+  <a href="/faqs">EF Hult Prize 2027 NIT Durgapur Registration &amp; Timeline →</a>
 </div>
 
 <!-- Hero Section -->
 <section class="speakers-hero">
-  <h1>Winners & Speakers</h1>
-  <p>Celebrating our champions and learning from industry leaders</p>
+  <h1>Winners &amp; Speakers</h1>
+  <p>Celebrating our campus champions and learning from industry leaders</p>
 </section>
 
 <!-- Winners Section -->
@@ -448,6 +449,58 @@
       Celebrating the visionary teams that transformed ideas into impact across
       the years
     </p>
+  </div>
+
+  <!-- 2026 Winners -->
+  <div class="year-section">
+    <div class="year-header">
+      <h3 class="year-title">2026</h3>
+      <div class="year-divider"></div>
+    </div>
+    <div class="winners-grid">
+      <div class="winner-card">
+        <div class="winner-card-image">
+          <span class="winner-badge">Winner</span>
+          <img src="{% static 'assets/agrisense2026.jpeg' %}" alt="Team AgriSense" />
+        </div>
+        <div class="winner-card-content">
+          <h3>AgriSense</h3>
+          <p>
+            An AI-powered crop disease detection solution using a compact
+            macro-lens attachment and edge-based image analysis to identify
+            microscopic plant health issues early and reduce crop loss.
+          </p>
+        </div>
+      </div>
+      <div class="winner-card">
+        <div class="winner-card-image">
+          <span class="winner-badge runner-up">1st Runner-Up</span>
+          <img src="{% static 'assets/gaadisetu2026.jpeg' %}" alt="Team GaadiSetu" />
+        </div>
+        <div class="winner-card-content">
+          <h3>GaadiSetu</h3>
+          <p>
+            A peer-to-peer two-wheeler rental platform for Tier-2 cities and
+            tourist regions, transforming idle local vehicles into a trusted,
+            insured last-mile mobility network.
+          </p>
+        </div>
+      </div>
+      <div class="winner-card">
+        <div class="winner-card-image">
+          <span class="winner-badge special">2nd Runner-Up</span>
+          <img src="{% static 'assets/agrinovax2026.jpeg' %}" alt="Team AgriNovaX" />
+        </div>
+        <div class="winner-card-content">
+          <h3>AgriNovaX</h3>
+          <p>
+            A crop-agnostic agri-waste monetization platform converting
+            agricultural residue into farmer-owned income by connecting farmers
+            directly with industrial buyers to curb stubble burning.
+          </p>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- 2025 Winners -->
@@ -657,8 +710,8 @@
 <!-- Speakers & Mentors Section -->
 <section class="speakers-mentors-section">
   <div class="section-header">
-    <h2>Speakers & Mentors 2025</h2>
-    <p>Learn from the best minds guiding our entrepreneurial journey</p>
+    <h2>Judges, Speakers &amp; Mentors</h2>
+    <p>Industry leaders and changemakers who guided our campus innovators</p>
   </div>
 
   <!-- Judge 1 -->

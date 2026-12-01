@@ -1,14 +1,16 @@
-{% extends 'base.html' %} {% load static %} {% block title %}Hult Prize - Create
+{% extends 'base.html' %} {% load static %} {% block title %}EF Hult Prize 2027 - Create
 Team{% endblock title %} {% block css %}
 <style>
   #preloader {
-    background: white url("{%static 'assets/spinner-gif.gif' %}") no-repeat
+    background: white url("{% static 'assets/spinner-gif.gif' %}") no-repeat
       center center;
     background-size: 10%;
     z-index: 100;
     height: 100vh;
     width: 100%;
     position: fixed;
+    top: 0;
+    left: 0;
   }
   .burger {
     position: absolute;
@@ -123,7 +125,7 @@ Team{% endblock title %} {% block css %}
             type="text"
             class="custom-input"
             id="lname-0"
-            name="lanme-0"
+            name="lname-0"
             value="{{ user.last_name }}"
             readonly
           />
@@ -290,13 +292,7 @@ Team{% endblock title %} {% block css %}
             id="fname-{{ forloop.counter }}"
             name="fname-{{ forloop.counter }}"
             value="{{ team_member.first_name }}"
-            {%
-            if
-            team_member.email|length
-            !="0"
-            %}readonly{%
-            endif
-            %}
+            {% if team_member.email %}readonly{% endif %}
           />
         </div>
       </div>
@@ -311,13 +307,7 @@ Team{% endblock title %} {% block css %}
             id="lname-{{ forloop.counter }}"
             name="lname-{{ forloop.counter }}"
             value="{{ team_member.last_name }}"
-            {%
-            if
-            team_member.email|length
-            !="0"
-            %}readonly{%
-            endif
-            %}
+            {% if team_member.email %}readonly{% endif %}
           />
         </div>
       </div>
@@ -335,13 +325,7 @@ Team{% endblock title %} {% block css %}
             id="email-{{ forloop.counter }}"
             name="email-{{ forloop.counter }}"
             value="{{ team_member.email }}"
-            {%
-            if
-            team_member.email|length
-            !="0"
-            %}readonly{%
-            endif
-            %}
+            {% if team_member.email %}readonly{% endif %}
           />
         </div>
       </div>
@@ -356,13 +340,7 @@ Team{% endblock title %} {% block css %}
             id="phone-{{ forloop.counter }}"
             name="phone-{{ forloop.counter }}"
             value="{{ team_member.phone_no }}"
-            {%
-            if
-            team_member.email|length
-            !="0"
-            %}readonly{%
-            endif
-            %}
+            {% if team_member.email %}readonly{% endif %}
           />
         </div>
       </div>

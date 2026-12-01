@@ -112,9 +112,9 @@
                 <tr>
                     <td class="position">#{{ forloop.counter }}</td>
                     <td class="username" 
-                    {% if forloop.first%}
+                    {% if forloop.first %}
                         style="background-image: linear-gradient(90deg, #FF8E00, #FFE400);" 
-                    {%endif%}
+                    {% endif %}
                     >{{entry.user.username }}</td>
                     <td class="points">{{ entry.points }}</td>
                 </tr>

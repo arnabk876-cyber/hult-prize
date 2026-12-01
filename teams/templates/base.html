@@ -8,12 +8,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
       rel="icon"
+      type="image/svg+xml"
+      href="{% static 'assets/favicon-2027.svg' %}"
+    />
+    <link
+      rel="alternate icon"
       type="image/x-icon"
       href="{% static 'assets/newfavicon.png' %}"
     />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link
@@ -25,15 +30,26 @@
     />
     <style>
       :root {
-        --pink: #ec008c;
-        --purple: #1d1563;
-        --gradient-start: #2a1dd8;
-        --gradient-end: #ce038c;
+        --pink: #e93099;
+        --hot-pink: #fe2167;
+        --purple: #902991;
+        --indigo: #3c266c;
+        --solar-gold: #fdbf11;
+        --solar-orange: #fe7e1b;
+        --solar-pink: #ff417f;
+        --ink: #150007;
+        --ink-surface: #230614;
+        --gradient-start: #3c266c;
+        --gradient-mid: #902991;
+        --gradient-end: #e93099;
+        --grad-purple: linear-gradient(135deg, #3c266c 0%, #902991 52%, #e93099 84%, #fe2167 100%);
+        --grad-solar: linear-gradient(135deg, #fdbf11 0%, #fe7e1b 50%, #ff417f 100%);
+        --grad-banner: linear-gradient(90deg, #3c266c 0%, #902991 38%, #e93099 72%, #fe7e1b 100%);
         --green: #29a64c;
-        --black: #000000;
+        --black: #150007;
         --white: #ffffff;
-        --gray-text: #6f6f6f;
-        --gray-bg: #f5f5f5;
+        --gray-text: #5a4850;
+        --gray-bg: #faf6f8;
         --skyblue: #0174ad;
         --darkgreen: #0a6723;
       }
@@ -45,8 +61,9 @@
       }
 
       body {
-        font-family: "Inter", "Poppins", sans-serif;
+        font-family: "Figtree", "Inter", "Poppins", sans-serif;
         overflow-x: hidden;
+        color: var(--ink);
       }
     </style>
     {% block css %}{% endblock css %}
@@ -60,12 +77,14 @@
     <!-- navbar -->
     <nav class="navbar">
       <div class="leftNavBar">
-        <a href="/"
+        <a href="/" class="brand-lockup"
           ><img
-            src="{% static 'assets/hultprizelogonewcropped.png' %}"
-            alt="Hult Prize Logo"
+            src="{% static 'assets/brand27/hp-atomized-dark-bg.png' %}"
+            alt="EF Hult Prize 2027"
             class="logo-img"
-        /></a>
+          /><span class="brand-divider"></span
+          ><span class="brand-host">EDC NITD</span></a
+        >
       </div>
       <div class="rightNavBar">
         <a href="/" class="nav-link">Home</a>
@@ -139,7 +158,12 @@
     <footer class="footer">
       <div class="footer-content">
         <div class="footer-section">
-          <h3 class="footer-heading">Hult Prize NIT Durgapur</h3>
+          <img
+            src="{% static 'assets/brand27/hp-horizontal-white.png' %}"
+            alt="EF Hult Prize"
+            style="width: 190px; height: auto; margin-bottom: 14px;"
+          />
+          <h3 class="footer-heading">EF Hult Prize 2027 · NIT Durgapur</h3>
           <p class="footer-subtitle">
             Organized by Entrepreneurship Development Cell
           </p>
@@ -232,7 +256,7 @@
 
       <div class="footer-bottom">
         <p>
-          Made with <i class="fa fa-heart"></i> by EDC Web Team | © 2026 EDC NIT
+          Made with <i class="fa fa-heart"></i> by EDC Web Team | © 2027 EDC NIT
           Durgapur. All Rights Reserved.
         </p>
       </div>

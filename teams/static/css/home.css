@@ -7,7 +7,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
+  font-family: "Figtree", "Inter", "Poppins", sans-serif;
 }
 
 .body {
@@ -151,10 +151,11 @@
 /* footer */
 /*  */
 .footer {
-  background-color: #000000;
+  background-color: #150007;
   color: #ffffff;
   width: 100%;
   padding: 60px 3rem 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .footer-content {
@@ -196,7 +197,7 @@
 
 .footer-text i {
   margin-right: 8px;
-  color: #ec008c;
+  color: #fe7e1b;
 }
 
 .footer-links {
@@ -217,7 +218,7 @@
 }
 
 .footer-links a:hover {
-  color: #ec008c;
+  color: #fdbf11;
 }
 
 .socials {
@@ -240,7 +241,7 @@
 }
 
 .social-link:hover {
-  background-color: #ec008c;
+  background: linear-gradient(135deg, #902991 0%, #e93099 60%, #fe7e1b 100%);
   color: #ffffff;
   transform: translateY(-2px);
 }

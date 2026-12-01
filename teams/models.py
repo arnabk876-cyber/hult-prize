@@ -46,7 +46,7 @@ class Speaker(models.Model):
         validators=[
             MinValueValidator(1900),
             MaxValueValidator(2100)
-        ],blank=True)
+        ], blank=True, null=True)
     def __str__(self):
         return "Speaker | " + self.name
 

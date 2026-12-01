@@ -133,7 +133,7 @@
                 {% for entry in leaderboard %}
                 <tr>
                     <td class="position" >#{{ forloop.counter }}</td>
-                    <td class="username" {% if forloop.first %}style="background-image: linear-gradient(90deg, #FF8E00, #FFE400);"{% elif foorloop.counter == 2 %}style="background-image: linear-gradient(120deg, #c4c4c4,  #e8e8e8,  #c7c7c7);"{% endif %}>{{ entry.user.username }}</td>
+                    <td class="username" {% if forloop.first %}style="background-image: linear-gradient(90deg, #FF8E00, #FFE400);"{% elif forloop.counter == 2 %}style="background-image: linear-gradient(120deg, #c4c4c4,  #e8e8e8,  #c7c7c7);"{% endif %}>{{ entry.user.username }}</td>
                     <td class="points">{{ entry.points }}</td>
                 </tr>
                 {% endfor %}

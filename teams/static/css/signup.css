@@ -7,19 +7,17 @@
   width: 100%;
   background-repeat: no-repeat;
   background-size: cover;
-  background-color: rgb(230, 0, 127);
+  background: linear-gradient(135deg, #150007 0%, #3c266c 45%, #902991 80%, #e93099 100%);
 }
 ::selection{
-  background: crimson;
+  background: #e93099;
   color: #fff;
 }
 #logo{
-  /* width: 30%; */
-  width: 170px;
-  /* min-height: 60px; */
+  width: 240px;
+  max-width: 100%;
   display: block;
   margin: auto;
-  /* padding-bottom: 10px; */
 }
 .wrapper{
   overflow: hidden;
@@ -178,7 +176,7 @@ form .btn .btn-layer{
   width: 300%;
   position: absolute;
   left: -100%;
-  background-color: rgb(230, 0, 127);
+  background: linear-gradient(135deg, #3c266c 0%, #902991 52%, #e93099 84%, #fe2167 100%);
   border-radius: 5px;
   transition: all 0.4s ease;;
 }

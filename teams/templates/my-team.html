@@ -1,4 +1,4 @@
-{% extends 'base.html' %} {% load static %} {% block title %}Hult Prize - My
+{% extends 'base.html' %} {% load static %} {% block title %}EF Hult Prize 2027 - My
 Team{% endblock title %} {% block css %}
 <link rel="stylesheet" href="{% static 'css/my-team.css'%}" />
 <link
@@ -30,10 +30,12 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome
     height: 100vh;
     width: 100vw;
     position: fixed;
+    top: 0;
+    left: 0;
   }
 
   .card-header {
-    background-color: rgb(230, 0, 127);
+    background: var(--grad-purple);
     color: white;
   }
   .burger {
@@ -44,7 +46,8 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome
   .team-container {
     flex-direction: column;
     margin-top: 100px;
-    height: 60vh;
+    min-height: 60vh;
+    height: auto;
   }
 
   @media (max-width: 968px) {
@@ -111,16 +114,23 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome
         {{ mt.team_leader }}
         <i class="fa-solid fa-crown"></i>
       </li>
-      {% endif %} {% for tm in mt.team_members %} {% if tm.first_name|length > 0
-      %}
+      {% endif %} {% for tm in mt.team_members %} {% if tm.first_name|length > 0 %}
       <li class="list-group-item">{{ tm.first_name }} {{ tm.last_name }}</li>
       {% endif %} {% endfor %}
     </ul>
   </div>
+  {% empty %}
+  <h2 class="my-3 teamName">My Team</h2>
+  <div class="line_"></div>
+  <div class="text-center my-4">
+    <p class="text-muted">You are not part of any team yet.</p>
+    <a href="/create-team" class="btn btn-outline-danger mx-2">Create Team</a>
+    <a href="/join-team" class="btn btn-outline-primary mx-2">Join Team</a>
+  </div>
   {% endfor %}
 
   <div class="logo my-3">
-    <img src="{% static 'assets/hultprizelogonewcropped.png' %}" alt="" />
+    <img src="{% static 'assets/brand27/hp-atomized-light-purple.png' %}" alt="EF Hult Prize 2027 Logo" />
   </div>
 </div>
 {% comment %}

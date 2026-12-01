@@ -1,5 +1,5 @@
 {% extends 'base.html' %} {% load static %} {% block title %}How to Register &
-Timeline - Hult Prize NITD{% endblock title %} {% block css %}
+Timeline - EF Hult Prize 2027 NITD{% endblock title %} {% block css %}
 <style>
   * {
     margin: 0;
@@ -12,8 +12,8 @@ Timeline - Hult Prize NITD{% endblock title %} {% block css %}
   }
 
   .gradient-banner {
-    background: linear-gradient(90deg, #2a1dd8 0%, #ce038c 100%);
-    padding: 14px 0;
+    background: var(--grad-banner);
+    padding: 14px 16px;
     text-align: center;
     position: relative;
     width: 100%;
@@ -74,7 +74,7 @@ Timeline - Hult Prize NITD{% endblock title %} {% block css %}
 
   /* Hero Section */
   .page-header {
-    background: linear-gradient(135deg, #1d1563 0%, #0d0b3d 100%);
+    background: linear-gradient(135deg, #150007 0%, #3c266c 55%, #902991 100%);
     padding: 60px 2rem 60px;
     text-align: center;
     color: var(--white);
@@ -91,12 +91,12 @@ Timeline - Hult Prize NITD{% endblock title %} {% block css %}
     height: 100%;
     background-image: radial-gradient(
         circle at 20% 30%,
-        rgba(236, 0, 140, 0.1) 0%,
+        rgba(254, 126, 27, 0.18) 0%,
         transparent 50%
       ),
       radial-gradient(
         circle at 80% 70%,
-        rgba(42, 29, 216, 0.1) 0%,
+        rgba(233, 48, 153, 0.2) 0%,
         transparent 50%
       );
     pointer-events: none;
@@ -217,31 +217,31 @@ Timeline - Hult Prize NITD{% endblock title %} {% block css %}
   }
 
   .timeline-card {
-    background: linear-gradient(135deg, #1d1563 0%, #2a1dd8 100%);
+    background: linear-gradient(135deg, #150007 0%, #292563 55%, #3c266c 100%);
     border-radius: 20px;
     padding: 40px;
     color: var(--white);
     position: relative;
     overflow: hidden;
     transition: all 0.4s ease;
-    box-shadow: 0 10px 30px rgba(29, 21, 99, 0.3);
+    box-shadow: 0 10px 30px rgba(21, 0, 7, 0.28);
   }
 
   .timeline-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 15px 45px rgba(29, 21, 99, 0.4);
+    box-shadow: 0 15px 45px rgba(144, 41, 145, 0.38);
   }
 
   .timeline-date {
     font-size: 15px;
     font-weight: 700;
-    color: var(--pink);
+    color: #fdbf11;
     text-transform: uppercase;
     letter-spacing: 1.5px;
     margin-bottom: 16px;
     display: inline-block;
     padding: 6px 16px;
-    background: rgba(236, 0, 140, 0.15);
+    background: rgba(254, 126, 27, 0.18);
     border-radius: 9999px;
   }
 
@@ -448,15 +448,15 @@ Timeline - Hult Prize NITD{% endblock title %} {% block css %}
 {% endblock css %} {% block body %}
 <!-- Gradient Banner -->
 <div class="gradient-banner">
-  <a href="https://www.hultprize.org/en/hult-prize-winners/2025/stick-em"
-    >Meet Stick 'Em, our 2025 Hult Prize winners</a
+  <a href="https://www.hultprize.org" target="_blank" rel="noopener noreferrer"
+    >EF Hult Prize 2027: "UNLIMITED" — Build for People &amp; the Planet →</a
   >
 </div>
 
 <!-- Page Header -->
 <section class="page-header">
-  <h1>How to Register & Timeline</h1>
-  <p>Everything you need to know to participate in Hult Prize 2026</p>
+  <h1>How to Register &amp; Timeline</h1>
+  <p>Everything you need to know to participate in EF Hult Prize 2027</p>
 </section>
 
 <!-- Content -->
@@ -530,7 +530,7 @@ Timeline - Hult Prize NITD{% endblock title %} {% block css %}
 
   <!-- Timeline Section -->
   <div class="section-card">
-    <h2>Competition Timeline 2026</h2>
+    <h2>Competition Timeline 2027</h2>
 
     <div class="timeline-grid">
       <div class="timeline-card">
@@ -578,10 +578,10 @@ Timeline - Hult Prize NITD{% endblock title %} {% block css %}
     <div class="info-box">
       <h4>What Happens Next?</h4>
       <p>
-        Winning teams from the on-campus round will advance to compete at the
-        Regional Finals, held in one of six countries worldwide. Regional
-        winners then proceed to the Global Finals for a chance to win the $1
-        million prize and launch their venture with global support!
+        Winning teams from the on-campus round advance to the Nationals, followed
+        by the EF Hult Prize Digital Incubator and the in-person Global
+        Accelerator. Top global finalists pitch live at the Global Finals for a
+        chance to win US$ 1,000,000 in seed funding to scale their venture!
       </p>
     </div>
   </div>

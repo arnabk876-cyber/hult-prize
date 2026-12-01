@@ -208,13 +208,12 @@ Welcome to Quiz
     <div class="container">
         <!-- code here -->
         <div class="text-box">
-            <h1>HULT SPARK</h1>
-            <img src="{% static 'assets/hult_logo.png' %}" alt="Hult Logo" style="width: 120px; padding-left: 10px;">
+            <h1>HULT SPARK 2027</h1>
         </div>
         <p>Ignite your entrepreneurial spirit with Hult Spark, an exciting online quiz event centered around the Hult Prize and the world of entrepreneurship!</p>
         <div class="button-container">
-            <a href="{% url 'leaderboard' %}"><button class="quiz-start secondary-button">Leaderboard</button></a>
-            <form action="{% url 'start_quiz' %}" method="get">
+            <a href="{% url 'quiz:leaderboard' %}"><button class="quiz-start secondary-button">Leaderboard</button></a>
+            <form action="{% url 'quiz:start_quiz' %}" method="get">
                 <button type="submit" class="quiz-start">Start Quiz</button>
             </form>
         </div>
