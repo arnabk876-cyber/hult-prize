@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="hp27OfficialFav" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDBF11" />
+      <stop offset="50%" stop-color="#FE7E1B" />
+      <stop offset="100%" stop-color="#FF417F" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#150007" />
+  <!-- Exact two-panel trophy silhouette from official 2027 brand assets -->
+  <!-- Left convex quarter-arch panel (Paper White) -->
+  <path d="M12 14 C23 14, 30 25, 30 50 H12 V14 Z" fill="#FFFFFF" />
+  <!-- Right concave upward-flaring panel (Solar Gold -> Orange -> Hot Pink) -->
+  <path d="M31 14 H54 C41 18, 39 30, 39 50 H31 V14 Z" fill="url(#hp27OfficialFav)" />
+</svg>
