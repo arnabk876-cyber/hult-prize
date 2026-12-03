@@ -1,3 +1,4 @@
+from .google_sheets import sync_registration
 import csv
 import re
 import uuid
@@ -409,13 +410,16 @@ def handleSignUp(request):
                 user.last_name = last_name
                 user.save()
                 auth_token = str(uuid.uuid4())
-                Team.objects.create(
+                team = Team.objects.create(
                     user=user,
                     auth_token=auth_token,
                     leader_phone_no=phone_no,
                     is_leader=False,
                 )
                 sendMail(email, auth_token, request=request)
+                transaction.on_commit(
+                    lambda u=user, t=team: sync_registration(u, t)
+                )
             return redirect("/token")
         except Exception:
             messages.error(request, "Error occurred while creating your account.")
